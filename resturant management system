@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Foodie's Restaurant</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Our Restaurant</h2>
+        <p>Delicious food delivered with love ❤️</p>
+    </section>
+
+    <section class="menu">
+        <h2>Our Menu</h2>
+
+        <div class="food-container">
+            <div class="food-item">
+                <h3>Burger</h3>
+                <p>Price: $5</p>
+                <button onclick="order()">Order Now</button>
+            </div>
+
+            <div class="food-item">
+                <h3>Pizza</h3>
+                <p>Price: $8</p>
+                <button onclick="order()">Order Now</button>
+            </div>
+
+            <div class="food-item">
+                <h3>Pasta</h3>
+                <p>Price: $6</p>
+                <button onclick="order()">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Foodie's Restaurant</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: #ff4d4d;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 50px;
+    background: #f2f2f2;
+}
+
+.menu {
+    padding: 30px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.food-item {
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+footer {
+    margin-top: 20px;
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+function order() {
+    alert("Your order has been placed successfully!");
+}
